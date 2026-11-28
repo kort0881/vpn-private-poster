@@ -1,1 +1,0 @@
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@sg.foldandflyhigh.com:443?type=ws&security=tls&sni=sg.foldandflyhigh.com&alpn=http%2F1.1&host=sg.foldandflyhigh.com&path=%2F#[947][US][0][TROJAN][None][DeamNet_Proxy][2026-11-25][2026-11-28
