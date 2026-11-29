@@ -1,55 +1,54 @@
 {
   "schema_version": 2,
-  "checked_at": "2026-11-28T23:32:52+00:00",
-  "duration_seconds": 831.58,
+  "checked_at": "2026-11-29T05:42:50+00:00",
+  "duration_seconds": 808.84,
   "checked_count": 1000,
   "raw_lines_found": 11109,
   "total_found": 11109,
-  "parsed": 996,
-  "dns_passed": 955,
-  "tcp_passed": 408,
-  "protocol_passed": 23,
-  "published_count": 23,
+  "parsed": 988,
+  "dns_passed": 941,
+  "tcp_passed": 377,
+  "protocol_passed": 26,
+  "published_count": 26,
   "by_protocol": {
-    "hysteria2": 8,
-    "vless": 12,
-    "ss": 11,
-    "hy2": 1
+    "ss": 14,
+    "vless": 11,
+    "trojan": 1,
+    "hysteria2": 3
   },
   "by_region": {
-    "Other": 2,
-    "Europe": 22,
+    "Europe": 23,
     "Unknown": 2,
-    "Asia": 3,
-    "USA": 2,
+    "Other": 1,
+    "Asia": 2,
     "Russia": 1
   },
   "by_check_level": {
-    "tcp_only": 9,
-    "protocol": 23
+    "protocol": 26,
+    "tcp_only": 3
   },
   "failures": {
-    "parse": 4,
-    "dns": 41,
-    "tcp": 547,
-    "protocol": 376,
-    "timeout": 31,
-    "unsupported": 9
+    "parse": 12,
+    "dns": 47,
+    "tcp": 564,
+    "protocol": 348,
+    "timeout": 23,
+    "unsupported": 3
   },
-  "new_items": 21,
-  "removed_items": 27,
-  "stable_items": 2,
+  "new_items": 25,
+  "removed_items": 22,
+  "stable_items": 1,
   "critical_drop": false,
   "publish_allowed": true,
   "items": [
     {
-      "config_hash": "3ac90753538e8e1213787b07d38610eab9c64fce2bc553a86320e382fa6ff7cd",
-      "protocol": "vless",
+      "config_hash": "b92c2f7b38d2d9f8a391c309c532acfc03ee736e329830876f55789d152c509a",
+      "protocol": "ss",
       "region": "Europe",
-      "checked_at": "2026-11-28T23:19:08+00:00",
+      "checked_at": "2026-11-29T05:29:24+00:00",
       "check_level": "protocol",
       "status": "working",
-      "latency": 0.456,
+      "latency": 0.516,
       "error_code": null,
       "levels_passed": [
         "parse",
@@ -59,13 +58,141 @@
       ]
     },
     {
-      "config_hash": "c5ef43679185ba7421b80aa227e891e935c6063b4595e4914448ff5378b69637",
+      "config_hash": "0d582a57056490a37d5d5496c81a00b5422874237471c03993b205a235040560",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:29:30+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.516,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "c533708e6ed285af3a48826df9bdf773d70d6174c44386a93b9aec55834e2194",
+      "protocol": "vless",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:29:42+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.63,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "f4d46526a7a531dd5c56e1bb047f55a6de12f16e01b264232c66c9d0ab05767c",
+      "protocol": "vless",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:29:42+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.827,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "e10d83e5086d8efc052d9fbaa2449fc1a3310fe30c54dc1d50ee52fad316bb1a",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:29:49+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.496,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "e0470ed74f024b740c3183ca2723e3e7d3b24968948c2bdbce9ad392f0cbddf8",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:29:52+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.526,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "180586d1fa11bdd2f7cfa738c338d49d4e1a14c99875796a90e38c5620163e50",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:29:55+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.476,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "14b887d64f6123c2abb56ebf49107651740b4375088f735b58341314e49e416c",
+      "protocol": "vless",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:29:59+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 1.212,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "64e3620c6b39ee8ff4df448732a15e0ddf2bad341c011f25605d9bc5efe9e2b2",
+      "protocol": "trojan",
+      "region": "Unknown",
+      "checked_at": "2026-11-29T05:29:59+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 1.098,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "a79cd513d89a75d020a9d447b1aef54d8aa91e178e961b66b4ee6aebfbb55e2a",
       "protocol": "vless",
       "region": "Unknown",
-      "checked_at": "2026-11-28T23:19:09+00:00",
+      "checked_at": "2026-11-29T05:30:02+00:00",
       "check_level": "protocol",
       "status": "working",
-      "latency": 8.936,
+      "latency": 1.214,
       "error_code": null,
       "levels_passed": [
         "parse",
@@ -75,29 +202,141 @@
       ]
     },
     {
-      "config_hash": "47a3435cb0ad6b25671c29dca3571d0d4d74be153ce8c7f93cd3cca9163acc7f",
-      "protocol": "ss",
-      "region": "Asia",
-      "checked_at": "2026-11-28T23:19:12+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.844,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "3633ec1804fa79d14394b1fe2dbd9859886177fd4e7717ac380edfee31c3eb4f",
+      "config_hash": "482793ded3eaacf4f6e5cd964ab793ee8d5d5e355c907886d4d7c0e28f510844",
       "protocol": "ss",
       "region": "Europe",
-      "checked_at": "2026-11-28T23:19:15+00:00",
+      "checked_at": "2026-11-29T05:30:04+00:00",
       "check_level": "protocol",
       "status": "working",
-      "latency": 0.332,
+      "latency": 0.515,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "b79053f5e24b3c74fe5bb835bb65f5b91c206df5445511954cebf0e77c7f7a9f",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:30:04+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.528,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "f7610043dfa5340b2f610b6e1d7434a904951e2c925641351005bf9aa29410d9",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:30:04+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.495,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "ccf43ec9fe4788b545fd0dadcbbf98890ee8d67418aac5f93291a617113fc0fa",
+      "protocol": "vless",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:30:09+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.639,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "ab52f901903a0a2fda277232053fc5f8889f36affbf20c3f43f9447c2748dfdd",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:30:09+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.517,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "5d04fb00031e45078a255d632cdb32fa861a0ea6639fc5db8c5456fe87ea2296",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:30:15+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.486,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "08a282f075e607f9cc00c824d5c829ce9c334eb2f5fddbaafbce2174addd7d74",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:30:16+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.496,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "a67fafe15b7b4e051b97c9dbd203fb16639302322a1d52888ecec405d3dbc660",
+      "protocol": "vless",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:30:20+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 3.779,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "598fc001b0286b6c38843aec47d877451cfd6b5236d12e36a13f6f4ad0734f95",
+      "protocol": "ss",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:30:22+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.499,
       "error_code": null,
       "levels_passed": [
         "parse",
@@ -110,10 +349,10 @@
       "config_hash": "116b4aeaef21f0bf87e79d4bd5a2683e7afbb3d9a0797079b21389a04554b96c",
       "protocol": "ss",
       "region": "Europe",
-      "checked_at": "2026-11-28T23:19:18+00:00",
+      "checked_at": "2026-11-29T05:30:23+00:00",
       "check_level": "protocol",
       "status": "working",
-      "latency": 0.322,
+      "latency": 0.498,
       "error_code": null,
       "levels_passed": [
         "parse",
@@ -123,13 +362,13 @@
       ]
     },
     {
-      "config_hash": "91a84dc94e4c56ddae3b56772d8420ea2670254daa3b1af1002f846c4afb01f7",
+      "config_hash": "b94eb0a0fa2902bf12abd40095393c34032d79d214ea6fe137b5b0d26e5f5a07",
       "protocol": "vless",
-      "region": "Unknown",
-      "checked_at": "2026-11-28T23:19:21+00:00",
+      "region": "Russia",
+      "checked_at": "2026-11-29T05:30:23+00:00",
       "check_level": "protocol",
       "status": "working",
-      "latency": 2.655,
+      "latency": 1.113,
       "error_code": null,
       "levels_passed": [
         "parse",
@@ -139,13 +378,45 @@
       ]
     },
     {
-      "config_hash": "d41d892d9191c022053273b7b404c17c445e40b02e2e7623f1c2d50d58ea10a2",
+      "config_hash": "65b88ca92a084cfcd33165dc71e7e0450b8214eebd4658c4a0db7883517c10bb",
+      "protocol": "vless",
+      "region": "Europe",
+      "checked_at": "2026-11-29T05:30:25+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 0.821,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "4da678bfe80f977af4b4c33b6ce8e188d57205b7a82d1f2ca4caeefb5a298379",
+      "protocol": "vless",
+      "region": "Asia",
+      "checked_at": "2026-11-29T05:30:26+00:00",
+      "check_level": "protocol",
+      "status": "working",
+      "latency": 1.018,
+      "error_code": null,
+      "levels_passed": [
+        "parse",
+        "dns",
+        "tcp",
+        "protocol"
+      ]
+    },
+    {
+      "config_hash": "4ab547487a9a203043d241731908468c968f89ca53142e8ed9ea4fa63d25820e",
       "protocol": "ss",
       "region": "Europe",
-      "checked_at": "2026-11-28T23:19:24+00:00",
+      "checked_at": "2026-11-29T05:30:26+00:00",
       "check_level": "protocol",
       "status": "working",
-      "latency": 0.329,
+      "latency": 0.513,
       "error_code": null,
       "levels_passed": [
         "parse",
@@ -155,29 +426,13 @@
       ]
     },
     {
-      "config_hash": "0ec4ec211b49b2c9c0bccd39c1386f2972a16925a3f17d4af70110bbceed3d74",
-      "protocol": "ss",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:30+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.352,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "0ac621c3f8d6746b3bfb15b3de94fa7a7fbb2eefaafee2728664b77409a8cdea",
+      "config_hash": "c8c25a06af4fe8dfe27b34922ecb96eb39ea970612f8a3707ebd7a0cbd9bfc43",
       "protocol": "vless",
       "region": "Europe",
-      "checked_at": "2026-11-28T23:19:30+00:00",
+      "checked_at": "2026-11-29T05:30:32+00:00",
       "check_level": "protocol",
       "status": "working",
-      "latency": 0.492,
+      "latency": 0.775,
       "error_code": null,
       "levels_passed": [
         "parse",
@@ -187,221 +442,13 @@
       ]
     },
     {
-      "config_hash": "cc8c0334cf7f2c6447123ca5bdfd5d1dd5ad8a062f1021eb0b84152e487d9543",
+      "config_hash": "d77ff232a121777de3f816306f3661d273a7e30355ea91e25bd8de5a72c8a2fb",
       "protocol": "vless",
       "region": "Europe",
-      "checked_at": "2026-11-28T23:19:33+00:00",
+      "checked_at": "2026-11-29T05:30:35+00:00",
       "check_level": "protocol",
       "status": "working",
-      "latency": 0.778,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "63182867fb04315d1e10f58e4e6e6aca63a010ccc964f7996d56906c97a3e315",
-      "protocol": "ss",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:34+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.34,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "dd60fbef559bab5988a9be698b5087255ecfe46eedb9cf0c172a773f64447f9f",
-      "protocol": "vless",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:39+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.467,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "ae0338a921bcffe7354cf7b51fa785dab456c3f11ff16bfe8a5c8604a8f171f2",
-      "protocol": "vless",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:44+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.539,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "d66df3b9933c144702b1381b6667475c71873ba10e57f2a6d28f27f7a11f61bb",
-      "protocol": "ss",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:47+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.358,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "92937557f910f2705761f0d8a18b047441336a9a393bead97ab8d49ccfb2cc3a",
-      "protocol": "ss",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:47+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.339,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "1053710acc3eac0f8617f33b0ac27260c6c4c8d18bf609a97aa3b6e6d8e92f4f",
-      "protocol": "vless",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:48+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.446,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "7ecb76b38d4360f952af5d1cad9a34ac1a51c1580b425304b0f3c4484ada92f1",
-      "protocol": "vless",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:53+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.402,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "fcf0dedff8a18c566c3a7b2e7d44e499a01d9b50fe7e9bbbe6fd3832e9ef4d00",
-      "protocol": "ss",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:56+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.337,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "0e0d2efd9706ba66df692cfd85f162776aea4eac7ad4eaddbacd2a0daf02954d",
-      "protocol": "ss",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:19:59+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.341,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "bb5b9b22a91d11854dd8ba48b176af260bfa6318ee3fd6b9556f5837db4c6998",
-      "protocol": "vless",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:20:00+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.424,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "469df63b741ecd32ea8e8a1c5e13f3f6b0eb40adcd7828ac5b75d2f02a14750e",
-      "protocol": "vless",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:20:06+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.503,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "0ab2a9ec21cab70a9e686442998f21b3fe9400132a42a20f8d0156ec0bd15d60",
-      "protocol": "vless",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:20:07+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 1.765,
-      "error_code": null,
-      "levels_passed": [
-        "parse",
-        "dns",
-        "tcp",
-        "protocol"
-      ]
-    },
-    {
-      "config_hash": "3a18a14facf43f35be1b2d5e0b503514fc47d49b8daa4329fa06e7836b6bcc22",
-      "protocol": "ss",
-      "region": "Europe",
-      "checked_at": "2026-11-28T23:20:10+00:00",
-      "check_level": "protocol",
-      "status": "working",
-      "latency": 0.343,
+      "latency": 3.717,
       "error_code": null,
       "levels_passed": [
         "parse",
