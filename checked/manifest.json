@@ -1,40 +1,26 @@
 {
-  "generated_at": "2026-11-29T23:54:13+00:00",
+  "generated_at": "2026-11-30T06:13:07+00:00",
   "files": [
     {
       "name": "Europe_part1_sub.txt",
       "region": "Europe",
-      "count": 26,
+      "count": 17,
       "check_level": "protocol",
-      "last_verified": "2026-11-29T23:54:13+00:00"
+      "last_verified": "2026-11-30T06:13:07+00:00"
     },
     {
       "name": "USA_part1_sub.txt",
       "region": "USA",
-      "count": 2,
+      "count": 4,
       "check_level": "protocol",
-      "last_verified": "2026-11-29T23:54:13+00:00"
-    },
-    {
-      "name": "Russia_part1_sub.txt",
-      "region": "Russia",
-      "count": 1,
-      "check_level": "protocol",
-      "last_verified": "2026-11-29T23:54:13+00:00"
-    },
-    {
-      "name": "Unknown_part1_sub.txt",
-      "region": "Unknown",
-      "count": 3,
-      "check_level": "protocol",
-      "last_verified": "2026-11-29T23:54:13+00:00"
+      "last_verified": "2026-11-30T06:13:07+00:00"
     },
     {
       "name": "Other_part1_sub.txt",
       "region": "Other",
       "count": 1,
       "check_level": "protocol",
-      "last_verified": "2026-11-29T23:54:13+00:00"
+      "last_verified": "2026-11-30T06:13:07+00:00"
     }
   ]
 }
