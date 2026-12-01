@@ -18,6 +18,7 @@ from __future__ import annotations
 import html
 import json
 import os
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -32,6 +33,12 @@ REPO_NAME = "vpn-private-poster"
 BRANCH = "main"
 
 MAX_MESSAGE_LENGTH = 4096
+
+# Ретраи Telegram API: 429 (Too Many Requests) приходит с parameters.retry_after,
+# а 5xx/сетевые обрывы — транзиентные. Без этого один 429 ронял весь прогон
+# и пост не публиковался (инцидент 01.12.2026, retry after 5).
+MAX_API_ATTEMPTS = 3
+MAX_RETRY_AFTER = 60
 
 _sess = requests.Session()
 
@@ -50,13 +57,71 @@ def _channel_id() -> str:
     return chat_id
 
 
+def _retry_after_seconds(data: dict, attempt: int) -> float:
+    """Пауза перед повтором: parameters.retry_after, иначе экспоненциальный бэкофф."""
+    params = data.get("parameters") or {}
+    raw = params.get("retry_after")
+    wait = None
+    if isinstance(raw, (int, float, str)) and str(raw).strip():
+        try:
+            wait = float(str(raw))
+        except ValueError:
+            wait = None
+    if wait is None:
+        wait = float(2 ** attempt)
+    return max(1.0, min(wait, MAX_RETRY_AFTER))
+
+
+def _is_retryable(status_code: int, description: str) -> bool:
+    return (
+        status_code == 429
+        or status_code >= 500
+        or description.startswith("Too Many Requests")
+        or description.startswith("Bad Gateway")
+    )
+
+
 def _api(method: str, **kwargs) -> dict:
+    """POST к Telegram Bot API с ретраями на 429/5xx/сетевые ошибки."""
     url = f"https://api.telegram.org/bot{_bot_token()}/{method}"
-    resp = _sess.post(url, json=kwargs, timeout=30)
-    data = resp.json()
-    if not data.get("ok"):
-        raise RuntimeError(f"Telegram API {method}: {data.get('description')}")
-    return data
+    last_error = f"Telegram API {method}: нет ответа"
+    for attempt in range(MAX_API_ATTEMPTS):
+        try:
+            resp = _sess.post(url, json=kwargs, timeout=30)
+        except requests.RequestException as exc:
+            last_error = f"Telegram API {method}: сетевая ошибка ({exc})"
+            if attempt == MAX_API_ATTEMPTS - 1:
+                break
+            wait = float(min(2 ** attempt, MAX_RETRY_AFTER))
+            print(f"⏳ {last_error} — повтор через {wait:.0f}с")
+            time.sleep(wait)
+            continue
+
+        try:
+            data = resp.json()
+        except ValueError:
+            last_error = f"Telegram API {method}: HTTP {resp.status_code}, ответ не JSON"
+            if attempt == MAX_API_ATTEMPTS - 1:
+                break
+            wait = float(min(2 ** attempt, MAX_RETRY_AFTER))
+            print(f"⏳ {last_error} — повтор через {wait:.0f}с")
+            time.sleep(wait)
+            continue
+
+        if data.get("ok"):
+            return data
+
+        description = data.get("description") or ""
+        last_error = f"Telegram API {method}: {description}"
+        if not _is_retryable(resp.status_code, description) or attempt == MAX_API_ATTEMPTS - 1:
+            raise RuntimeError(last_error)
+        wait = _retry_after_seconds(data, attempt)
+        print(
+            f"⏳ Telegram ответил «{description}» — повтор через {wait:.0f}с "
+            f"(попытка {attempt + 2}/{MAX_API_ATTEMPTS})"
+        )
+        time.sleep(wait)
+    raise RuntimeError(last_error)
 
 
 def _escape(text: str) -> str:

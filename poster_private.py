@@ -1335,54 +1335,99 @@ def push_to_repo() -> bool:
     return True
 
 
+# Ретраи Telegram API: 429 приходит с parameters.retry_after; без паузы
+# один 429 ронял отправку (инцидент 01.12.2026, retry after 5).
+TG_MAX_ATTEMPTS = 3
+TG_MAX_RETRY_AFTER = 60
+
+
+def _tg_retry_wait(j: dict, attempt: int) -> float:
+    """Пауза: parameters.retry_after, иначе экспоненциальный бэкофф."""
+    raw = (j.get("parameters") or {}).get("retry_after")
+    wait = None
+    if isinstance(raw, (int, float, str)) and str(raw).strip():
+        try:
+            wait = float(str(raw))
+        except ValueError:
+            wait = None
+    if wait is None:
+        wait = float(2 ** attempt)
+    return max(1.0, min(wait, TG_MAX_RETRY_AFTER))
+
+
+def _tg_retryable(status_code: int, description: str) -> bool:
+    return (
+        status_code == 429
+        or status_code >= 500
+        or description.startswith("Too Many Requests")
+        or description.startswith("Bad Gateway")
+    )
+
+
 def send_photo(chat_id: str, photo_path: str, caption: str, bot_token: str) -> bool:
     if DRY:
         print(f"[DRY] Отправка фото: {photo_path}")
         return True
-    try:
-        with open(photo_path, "rb") as ph:
-            r = _sess.post(
-                f"https://api.telegram.org/bot{bot_token}/sendPhoto",
-                data={"chat_id": chat_id, "caption": caption, "parse_mode": "HTML"},
-                files={"photo": ph},
-                timeout=60,
-            )
-        j = r.json()
-        if not j.get("ok"):
-            print(f"❌ Ошибка фото: {j.get('description')}")
+    for attempt in range(TG_MAX_ATTEMPTS):
+        try:
+            with open(photo_path, "rb") as ph:
+                r = _sess.post(
+                    f"https://api.telegram.org/bot{bot_token}/sendPhoto",
+                    data={"chat_id": chat_id, "caption": caption, "parse_mode": "HTML"},
+                    files={"photo": ph},
+                    timeout=60,
+                )
+            j = r.json()
+            if j.get("ok"):
+                return True
+            desc = j.get("description") or ""
+            if not _tg_retryable(r.status_code, desc) or attempt == TG_MAX_ATTEMPTS - 1:
+                print(f"❌ Ошибка фото: {desc}")
+                return False
+            wait = _tg_retry_wait(j, attempt)
+            print(f"⏳ Фото: «{desc}» — повтор через {wait:.0f}с "
+                  f"(попытка {attempt + 2}/{TG_MAX_ATTEMPTS})")
+            time.sleep(wait)
+        except Exception as e:
+            print(f"❌ Ошибка отправки фото: {e}")
             return False
-        return True
-    except Exception as e:
-        print(f"❌ Ошибка отправки фото: {e}")
-        return False
+    return False
 
 
 def send_message(chat_id: str, text: str, bot_token: str, reply_markup=None) -> bool:
     if DRY:
         print(f"[DRY] Сообщение: {text[:60]}...")
         return True
-    try:
-        payload = {
-            "chat_id": chat_id,
-            "text": text,
-            "parse_mode": "HTML",
-            "disable_web_page_preview": True,
-        }
-        if reply_markup:
-            payload["reply_markup"] = reply_markup
-        r = _sess.post(
-            f"https://api.telegram.org/bot{bot_token}/sendMessage",
-            json=payload,
-            timeout=30,
-        )
-        j = r.json()
-        if not j.get("ok"):
-            print(f"❌ Ошибка сообщения: {j.get('description')}")
+    payload = {
+        "chat_id": chat_id,
+        "text": text,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": True,
+    }
+    if reply_markup:
+        payload["reply_markup"] = reply_markup
+    for attempt in range(TG_MAX_ATTEMPTS):
+        try:
+            r = _sess.post(
+                f"https://api.telegram.org/bot{bot_token}/sendMessage",
+                json=payload,
+                timeout=30,
+            )
+            j = r.json()
+            if j.get("ok"):
+                return True
+            desc = j.get("description") or ""
+            if not _tg_retryable(r.status_code, desc) or attempt == TG_MAX_ATTEMPTS - 1:
+                print(f"❌ Ошибка сообщения: {desc}")
+                return False
+            wait = _tg_retry_wait(j, attempt)
+            print(f"⏳ Сообщение: «{desc}» — повтор через {wait:.0f}с "
+                  f"(попытка {attempt + 2}/{TG_MAX_ATTEMPTS})")
+            time.sleep(wait)
+        except Exception as e:
+            print(f"❌ Ошибка отправки сообщения: {e}")
             return False
-        return True
-    except Exception as e:
-        print(f"❌ Ошибка отправки сообщения: {e}")
-        return False
+    return False
 
 
 def build_keyboard(file_meta: list[dict]) -> dict:
