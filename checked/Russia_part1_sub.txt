@@ -1,1 +1,2 @@
-ss://00799b08-1090-4ed3-bec0-0fa26816a703@186.246.8.13:443?mode=auto&path=%2Fapi%2Fv2%2Fstream&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=wnl.bootless.ru#%40ConfigV2RayNG
+ss://YWVzLTI1Ni1nY206TlRpSEJnNjRmc1k4dThEYkdydHlwRDlnUEdTTDM4NnA@185.22.152.168:18443#1465.%20%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%C2%B7%20ss%20%C2%B7%20442ms
+vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?encryption=none&type=ws&security=none&path=/v1&host=rzd.ru#[42574][RU][0][VLESS][None][ext_raw.githubusercontent.com][2026-08-16][2026-08-16
