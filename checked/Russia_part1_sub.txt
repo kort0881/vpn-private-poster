@@ -1,0 +1,1 @@
+ss://00799b08-1090-4ed3-bec0-0fa26816a703@186.246.8.13:443?mode=auto&path=%2Fapi%2Fv2%2Fstream&security=tls&encryption=none&insecure=0&type=xhttp&allowInsecure=0&sni=wnl.bootless.ru#%40ConfigV2RayNG
