@@ -1,1 +1,1 @@
-ss://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&fp=ios&security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc#[11506][RU][0][SS][None][oneclickvpnkeys][2026-12-01][2026-12-04
+ss://38308ff1-5aa9-494f-a25a-0f2870d56b3e@201.24.116.192:443?mode=gun&security=tls&encryption=none&fp=edge&type=grpc&serviceName=mobile.api.Event&allowInsecure=0&sni=vps3.nemnogogo.com#[1594][RU][0][SS][None][v2rayngvpn][2026-12-04][2026-12-04
