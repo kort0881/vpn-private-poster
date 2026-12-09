@@ -1,3 +1,1 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%28Italy%29%20189%20-%20aceo
-ss://b56a7590-d6fc-461f-8bbf-bbaa02e33747@64.49.15.180:2083?security=reality&encryption=none&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#%40V2rayNGVPN%20%3E%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
-ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#%40ConfigV2RayNG
+ss://732065d9-b731-4199-95ce-232baf296246@trtn.fusetea.ir:4545?mode=auto&path=%2F&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#[4397][IR][0][SS][None][shh_proxy][2026-12-03][2026-12-07
