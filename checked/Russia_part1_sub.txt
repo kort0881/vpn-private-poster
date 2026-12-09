@@ -1,0 +1,1 @@
+ss://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?encryption=none&security=tls&sni=baza221.wba-pn.ru&fp=chrome&alpn=http%2F1.1&type=ws&path=%2F#[3857][RU][0][SS][None][proxy_kafee][2026-12-04][2026-12-07
