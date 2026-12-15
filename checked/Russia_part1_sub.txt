@@ -1,0 +1,1 @@
+ss://9360ee71-271c-40f2-9252-579aa5b5ccc5@195.10.205.225:8503?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=tuzema.karzino-connected.com#[4557][RU][0][SS][None][marambashi][2026-12-11][2026-12-13
