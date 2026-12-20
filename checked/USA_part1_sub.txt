@@ -1,4 +1,2 @@
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.34:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40ConfigV2RayNG
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.16:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40ConfigV2RayNG
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.107.226.141:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40ConfigV2RayNG
-trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast1.kingmna.com:443?fp=chrome&host=jdtznin50fel.global.ssl.fastly.net&mode=auto&path=%2F&security=tls&sni=office.net&type=xhttp#4Jadi-7e188cf7c9
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@66.163.122.94:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%40ConfigV2RayNG
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&security=tls&sni=hk.catxstar.com#@V2ray_Collector
