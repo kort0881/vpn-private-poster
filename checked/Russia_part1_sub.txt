@@ -1,0 +1,1 @@
+ss://4b0f681b-16c7-449e-a9f3-e2fda6690633@45.92.161.22:2053?security=reality&encryption=none&pbk=ubx6jQMHBeLwEtWjyhliptI9tXMGppiYE2yKO0QqIwo&headerType=none&fp=firefox&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=4761ff99#%40ConfigV2RayNG
