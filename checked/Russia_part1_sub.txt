@@ -1,1 +1,0 @@
-vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:4100?encryption=none&type=ws&security=none&path=%2Fv1&host=live.ok.ru&fp=edge#
