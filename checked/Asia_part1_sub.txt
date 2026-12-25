@@ -1,7 +1,1 @@
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#%F0%9F%87%B8%F0%9F%87%AC%20SG_218
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#%f0%9f%87%af%f0%9f%87%b5%20JP%2076
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.244.14.18:19999#%F0%9F%87%B2%F0%9F%87%BE%20%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%20%28Malaysia%29%201620%20-%20aceo
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1625...%20%2313
-ss://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=a51c3ccb2320024a#YFZ%20888%20%40Outline_Vpn
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.6.19:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1625...%20%2311
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.247.197.93:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#ShadowsocksM23
