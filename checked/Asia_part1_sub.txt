@@ -1,2 +1,2 @@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.83.114.108:19999#%f0%9f%87%a8%f0%9f%87%bf%20CZ%2010
-ss://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?encryption=none&type=raw&security=reality&sni=www.cloudflare.com&fp=random&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&headertype=none#[3886][IN][0][SS][None][DeamNet_Proxy][2026-12-27][2026-12-28
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.88:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#ShadowsocksM16
