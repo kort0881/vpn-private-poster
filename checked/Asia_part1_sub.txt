@@ -1,2 +1,1 @@
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.61:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#ShadowsocksM13
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.88:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#ShadowsocksM16
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.247.239.153:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#ShadowsocksM20
